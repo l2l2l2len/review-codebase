@@ -1,59 +1,5 @@
 import React from 'react';
 
-const PrivacyPolicyContent = () => {
-  return (
-    <section className="bg-mint min-h-screen py-20 px-4 md:px-0">
-      <div className="container max-w-[800px] mx-auto">
-        {/* Page Titles */}
-        <div className="space-y-6 mb-12">
-          <h1 className="text-forest font-display font-black uppercase text-[48px] md:text-[80px] leading-[0.85] text-center tracking-tighter">
-            Our Privacy Policy
-          </h1>
-          <h2 className="text-forest font-display font-bold uppercase text-[24px] md:text-[32px] text-center tracking-tight">
-            Updated: June 2025
-          </h2>
-        </div>
-
-        {/* Main Content Card */}
-        <div className="content-card shadow-brutalist mb-16">
-          <div className="space-y-10 text-forest">
-            {/* Intro text */}
-            <h2 className="text-forest font-display font-bold text-[24px] md:text-[28px] leading-[1.3] text-left normal-case tracking-normal">
-              We&apos;re mums too — we get it. <br /><br />
-              You&apos;re trusting us with your information, and that&apos;s a big deal. 
-              This Privacy Policy explains what we collect, why we collect it, and how we 
-              keep it safe across our website, waitlist, and the Maggie app.
-            </h2>
-
-            <div className="space-y-8 font-body text-[18px] leading-[1.6]">
-              {/* Section 1 */}
-              <div>
-                <p>
-                  <strong className="font-bold">1. Who We Are</strong><br />
-                  We&apos;re Maggie, a free app made by mums, for mums, helping you find local parks, playgrounds and community activities. Our website is maggie-app.com and our app is available via iOS/Android (coming soon!).
-                </p>
-              </div>
-
-              {/* Section 2 */}
-              <div className="space-y-4">
-                <p>
-                  <strong className="font-bold">2. What We Collect</strong><br />
-                  We only collect what we need to make Maggie useful for you:
-                </p>
-
-                <div className="space-y-4">
-                  <p><strong className="font-bold">On the Website & Waitlist:</strong></p>
-                  <ul className="list-disc pl-6 space-y-2">
-                    <li><strong className="font-bold">Your name and email address</strong> (if you sign up)</li>
-                    <li><strong className="font-bold">Device info and usage data</strong> (like most websites, we use analytics to understand how people use the site)</li>
-                  </ul>
-                </div>
-
-                <div className="space-y-4 mt-6">
-                  <p><strong className="font-bold">In the Maggie App (once live):</strong></p>
-                  <ul className="list-disc pl-6 space-y-2">
-                    <li><strong classNameimport React from 'react';
-
 const PrivacyPolicyContent: React.FC = () => {
   return (
     <section className="flex flex-col items-center px-4 py-20 bg-[#B6EADA]">
